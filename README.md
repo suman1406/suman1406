@@ -1,232 +1,47 @@
-<!-- =========================
-        SUMAN PANIGRAHI
-========================= -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=340&color=gradient&customColorList=0A0A0A,1A1A2E,16213E,0F3460&text=Suman%20Panigrahi&fontSize=78&fontColor=ffffff&animation=twinkling&fontAlignY=42" alt="Suman Panigrahi Banner"/>
-  
-  <h1 align="center">Hi 👋, I'm Suman Panigrahi</h1>
-  <h3 align="center">Software Engineer • AI Builder • Founder • Content Creator</h3>
-  
-  <p><strong>Final-Year Computer Science Student</strong> crafting AI-powered products, scalable systems, and cinematic educational experiences.</p>
-  
-  <p>
-    <strong>Founder @ SecondSeat</strong> • 
-    <strong>Founder @ SecondOrigin</strong> • 
-    <strong>Creator @ SnapAlgo</strong>
-  </p>
+# Suman Panigrahi
 
-  <div>
-    <a href="https://www.sumanpanigrahi.me/">
-      <img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
-    </a>
-    <a href="https://linkedin.com/in/sumanpanigrahiman">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/suman1406">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-    <a href="mailto:psuman7155@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-    <a href="https://topmate.io/suman_pani">
-      <img src="https://img.shields.io/badge/Topmate-FF5733?style=for-the-badge&logo=topmate&logoColor=white" alt="Topmate"/>
-    </a>
-  </div>
+**Software Engineer · Backend & Applied AI · Founder, SOAI Labs**
 
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=suman1406&style=for-the-badge&color=00F0FF&label=PROFILE%20VIEWS" alt="Profile Views"/>
-</div>
+I’m a 2026 Computer Science and Engineering graduate based in Hyderabad. I build backend systems, AI integrations, and products that take a workflow from prototype to something people can use. I’m open to backend engineering, applied AI, and forward-deployed engineering roles.
 
----
+[Portfolio](https://www.sumanpanigrahi.me/) · [SOAI Labs](https://soail.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sumanpanigrahiman/)
 
-## 🪐 About Me
+## SOAI Labs
 
-<div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/raw/main/gifs/developer.gif" width="280" alt="Developer Vibes"/>
-</div>
+I founded [SOAI Labs](https://soail.vercel.app/), a software studio that builds websites, mobile apps, and custom business tools. I work directly with clients to define the workflow, build and test the software, and incorporate feedback before handover.
 
-I'm a passionate software engineer at the intersection of **AI**, **backend systems**, and **creative storytelling**. I build intelligent products, scalable architectures, and transform complex concepts into engaging visual experiences through 3D animations.
+- **Orderlio** — A multi-tenant ordering and POS product. Customers place orders from their phones, while staff manage orders in separate views. Built with Next.js, NestJS, PostgreSQL, and Redis.
+- **Study Buddy** — An exam-prep agent project exploring how AI can help students study from their own material.
 
-**Beyond Code:**
-- Turning DSA, System Design & AI into cinematic 3D content
-- Co-founding digital ventures
-- Exploring LLM Engineering & Distributed Systems
+## Selected projects
 
----
+| Project | What I built |
+| --- | --- |
+| [Document Intelligence RAG](https://github.com/suman1406/Document-Intelligence-RAG) | A Python and FastAPI pipeline for querying documents, with FAISS retrieval, cross-encoder reranking, and structured JSON output. |
+| **SecondSeat** | A real-time voice AI assistant that combines transcription and document retrieval. I worked on reducing latency in the end-to-end response path. |
+| **Android finance journal** · In progress | An offline-first ledger with text and voice entry, manual review, and separate tracking for personal spending and shared money. |
 
-## 🚀 What I'm Up To
+[See demos and more projects](https://www.sumanpanigrahi.me/)
 
-**🔨 Building**
-- **SecondSeat** — Real-time AI Interview Intelligence
-- **SecondOrigin** — Premium AI & Software Studio
-- **SnapAlgo** — 3D Visual Learning for CS & AI
+## Work experience
 
-**🧠 Learning**
-- Distributed Systems • LLM Engineering • System Design • Cloud Architecture
+**ShivTrinetrix AI Labs · Software Developer Intern** · Jul–Oct 2026  
+Owned the backend for a web crawling and SEO auditing platform. Moved long-running jobs off the API request path with Redis and BullMQ, streamed progress via server-sent events, and fixed an AI recommendation path that could fail without surfacing the error.
 
-**💡 Interested In**
-- Artificial Intelligence • Scalable Backend • Developer Tools • Product Building
+**T.I.M.E. · Software Developer Intern** · May–Dec 2025  
+Built a Python/FastAPI pipeline that converted Word and PDF content into structured question data. Added queued payslip delivery with SendGrid and Redis, and built an internal task tracker used by the IT team.
 
-**🎯 Open To**
-- Software Engineering Roles • AI/ML Positions • Backend Opportunities • Collaborations
+**MetatronCube · App Developer Intern** · Feb–Jul 2024  
+Contributed to two production Flutter apps, including a real-time fan–artist platform, and built Node.js/Express endpoints backed by MySQL.
 
----
+## Tools I build with
 
-## 🌟 Ventures
+- **Backend:** Python, TypeScript, FastAPI, NestJS, Express, PostgreSQL, Redis, BullMQ
+- **Applied AI:** RAG, embeddings, vector search, structured LLM outputs
+- **Web & mobile:** Next.js, React, Flutter
+- **Testing & delivery:** Docker, Playwright, Vitest, GitHub Actions
 
-### 🤖 SecondSeat
-AI-powered real-time interview copilot with transcription, knowledge retrieval, and instant tactical feedback.
+## Education
 
-**Tech:** FastAPI • Redis • LLMs • Vector Search
-
----
-
-### 🏢 SecondOrigin
-Premium technology studio building modern web, mobile, and AI solutions for visionary brands.
-
-**Tech:** Next.js • Node.js • MongoDB • Cloud
-
----
-
-### 🎥 SnapAlgo
-Cinematic 3D storytelling platform simplifying Computer Science, DSA, System Design & AI.
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c,cpp,dart" />
-
-### Frontend & Mobile
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,flutter" />
-
-### Backend & APIs
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,nestjs,redis" />
-
-### Databases
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,firebase,mysql" />
-
-### AI / ML / Computer Vision
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch" />
-
-### Cloud & DevOps
-<img src="https://skillicons.dev/icons?i=aws,docker,vercel,githubactions" />
-
-### Tools & Design
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,blender" />
-
-
-### Currently Exploring
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,tensorflow,pytorch" />
-
-</div>
-
----
-
-## 💼 Professional Experience
-
-**Software Developer Intern** — *T.I.M.E.*  
-**May 2025 – Dec 2025**
-- Built cross-platform apps with **Flutter** & **Next.js**
-- Redesigned databases → **80% efficiency improvement**
-- Developed scalable backend APIs
-
-**App Developer Intern** — *MetatronCube*  
-**Feb 2024 – Jul 2024**
-- Built secure fan-artist engagement platform
-- Developed real-time features with **Node.js** + **Flutter**
-
----
-
-## 🏆 Featured Projects
-
-- **SecondSeat** — AI Interview Intelligence (FastAPI + Redis + LLMs)
-- **LexiParse** — AI Document Understanding (Python + NLP + LLMs)
-- **Gesture-Controlled AI Vocoder** — OpenCV + Computer Vision Magic
-- **Quick Attendance** — Real-time Flutter + Firebase App
-- **Fake News Detection** — Graph ML Research Project
-- **SnapAlgo** — 3D Educational Content Platform
-
-**[→ Explore All Projects](https://www.sumanpanigrahi.me//)**
-
----
-
-## 📊 GitHub Cosmos
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=suman1406&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suman1406&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=suman1406&theme=tokyonight&hide_border=true" alt="Streak"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suman1406&bg_color=0D1117&color=00F0FF&line=00F0FF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=suman1406&theme=tokyonight" alt="Profile Summary"/>
-</div>
-
----
-
-## ⚔️ LeetCode Arena
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/psuman1406?theme=dark&font=Orbitron&ext=heatmap" alt="LeetCode"/>
-</div>
-
----
-
-## 🌐 Content & Community
-
-Sharing knowledge around **AI**, **System Design**, **Backend Engineering**, **DSA**, and **Developer Growth** through:
-- **SnapAlgo** (YouTube 3D Animations)
-- LinkedIn
-- Open Source
-- Technical Writing
-
----
-
-## 🌌 Let's Connect & Build Together
-
-<div align="center">
-  <a href="https://www.sumanpanigrahi.me/">
-    <img src="https://img.shields.io/badge/Portfolio-00F0FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-  </a>
-  <a href="https://linkedin.com/in/sumanpanigrahiman">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/suman1406">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:psuman7155@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://topmate.io/suman_pani">
-    <img src="https://img.shields.io/badge/Book%20a%20Call-FF5733?style=for-the-badge&logo=topmate&logoColor=white"/>
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/raw/main/gifs/coding-vibe.gif" width="320" alt="Coding Vibe"/>
-</div>
-
-<br>
-
-<div align="center">
-  <strong>Building products. Sharing knowledge. Solving meaningful problems with AI & Code.</strong>
-</div>
+- B.Tech, Computer Science and Engineering · Amrita Vishwa Vidyapeetham · 2026
+- Advanced Certificate Programme in Agentic AI & RAG Engineering · IITM Pravartak · In progress
