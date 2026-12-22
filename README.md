@@ -15,13 +15,24 @@ I founded [SOAI Labs](https://soail.vercel.app/), a software studio that builds 
 
 ## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| [Document Intelligence RAG](https://github.com/suman1406/Document-Intelligence-RAG) | A Python and FastAPI pipeline for querying documents, with FAISS retrieval, cross-encoder reranking, and structured JSON output. |
-| **SecondSeat** | A real-time voice AI assistant that combines transcription and document retrieval. I worked on reducing latency in the end-to-end response path. |
-| **Android finance journal** · In progress | An offline-first ledger with text and voice entry, manual review, and separate tracking for personal spending and shared money. |
+Public repositories you can explore (each links to its own documentation):
 
-[See demos and more projects](https://www.sumanpanigrahi.me/)
+| Project | Engineering focus |
+| --- | --- |
+| [Document Intelligence RAG](https://github.com/suman1406/Document-Intelligence-RAG) | FastAPI document ingestion and querying; hybrid retrieval, reranking, and structured responses. |
+| [Voice Game Master Agent](https://github.com/suman1406/Voice_Game_Master_Agent) | Real-time voice interaction, AI tool calling, and game-world state management. |
+| [QuickAttendance](https://github.com/suman1406/quick_attendance_server_code) | Express/MySQL attendance backend with QR workflows, authentication, and role-based management. [Flutter client](https://github.com/suman1406/QuickAttendance_Frontend). |
+| [Lila](https://github.com/suman1406/Lila_TicTacToe_Game) | Real-time multiplayer Tic-Tac-Toe with authoritative game logic, matchmaking, timed play, and rankings. |
+| [LMAX Cinemas](https://github.com/suman1406/lmax_cinemas) | NestJS backend foundation for a multi-tenant cinema system, with PostgreSQL row-level security and separate authentication flows. |
+| [Analytics Tool](https://github.com/suman1406/AnalyticsTool_server) | Express/MongoDB API for text and social-media analytics, with testing and a [web dashboard](https://github.com/suman1406/Analytics_frontend). |
+
+### Selected work with private source code
+
+- **SecondSeat** — Real-time voice AI assistant with contextual document retrieval. Built with a FastAPI/Python backend and an Electron/React/TypeScript desktop client; explored streaming session communication and response latency. Source code is private.
+- **Orderlio** — Multi-tenant QR ordering and point-of-sale platform. Separates customer ordering, staff operations, and administrative workflows. Source code is private.
+- **Android finance journal (in development)** — Offline-first ledger with text and voice entry, manual review, and separate tracking for personal spending and shared money. Source code is private.
+
+I keep client, employer, and commercial product code private. [Explore more of my work and demos on my portfolio](https://www.sumanpanigrahi.me/).
 
 ## Work experience
 
